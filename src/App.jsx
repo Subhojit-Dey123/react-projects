@@ -2,6 +2,7 @@
 import './App.css'
 import Accordion from './components/accordion/Accordion'
 import RandomColor from './components/RandomColor'
+import StarRating from './components/StarRating'
 
 function App() {
 
@@ -10,8 +11,12 @@ function App() {
     <>
     {/* Accordion Component */}
         {/* <Accordion/> */}
+
         {/* Random Color Component */}
-        <RandomColor/>
+        {/* <RandomColor/> */}
+
+        {/* Star rating component */}
+        <StarRating noOfStars={10}/>
     </>
   )
 }
